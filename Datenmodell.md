@@ -2,11 +2,9 @@
 
 ## Einzelkompnentent
 
-<img src="./media/image10.png" style="width:3in;height:3.375in"
-alt="Ein Bild, das Text, Screenshot, Schrift, Reihe enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Struktur der Objekte](./media/image10.png)
 
-<img src="./media/image11.jpg" style="width:7.5in;height:3.49138in"
-alt="Ein Bild, das Text, Karte, Diagramm, Atlas enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Struktur in Kartenansicht](./media/image11.jpg)
 
 ### POI (nicht Bestandteil des publizierten Route-Editor)
 
@@ -16,42 +14,31 @@ alt="Ein Bild, das Text, Karte, Diagramm, Atlas enthält. KI-generierte Inhalte 
 
 ### Route
 
-- Repräsentiert eine komplette Route, welche aus einem oder mehreren
-  Routenabschnitten besteht und zusätzliche Informationen wie Name, etc.
-  enthält.
+- Repräsentiert eine komplette Route, welche aus einem oder mehreren Routenabschnitten besteht und zusätzliche Informationen wie Name, etc. enthält.
 
-- Eine Ringroute (Ausgangspunkt = Zielpunkt) lässt sich mit mindestens
-  zwei Sections umsetzen.
+- Eine Ringroute (Ausgangspunkt = Zielpunkt) lässt sich mit mindestens zwei Sections umsetzen.
 
 ### Abschnitt/Section
 
-- Ein Abschnitt ist eine Routen-Etappe mit eigenem Bergsportcharakter,
-  welcher ein eigener Beschrieb aus dem Autorentool zugewiesen ist.
+- Ein Abschnitt ist eine Routen-Etappe mit eigenem Bergsportcharakter, welcher ein eigener Beschrieb aus dem Autorentool zugewiesen ist.
 
-- Besteht aus einer Abfolge von miteinander verbundenen Segmenten und
-  enthält zusätzliche Informationen wie Position innerhalb Route oder
-  fakultative Beschreibung
+- Besteht aus einer Abfolge von miteinander verbundenen Segmenten und enthält zusätzliche Informationen wie Position innerhalb Route oder fakultative Beschreibung
 
-- Ein Abschnitt verläuft eindeutig von A nach B, ohne doppelt begangene
-  Passagen und ohne Lücken. A ist nicht gleich B.
+- Ein Abschnitt verläuft eindeutig von A nach B, ohne doppelt begangene Passagen und ohne Lücken. A ist nicht gleich B.
 
 - Es gibt Hauptrouten-Abschnitte und fakultativ auch Varianten.
 
-- Ein Abschnitt kann nur genau einer Route zugewiesen sein. Könnte je
-  nach Bedürfnis auch anders definiert werden.
+- Ein Abschnitt kann nur genau einer Route zugewiesen sein. Könnte je nach Bedürfnis auch anders definiert werden.
 
 ### segment_section (Segment von Abschnitten)
 
-- Beschreibt die Zuordnung von Segmenten zu Routenabschnitten (Sections)
-  und umgekehrt.
+- Beschreibt die Zuordnung von Segmenten zu Routenabschnitten (Sections) und umgekehrt.
 
-- Die Integrität der Daten wird über Foreign-Key Constraints
-  sichergestellt.
+- Die Integrität der Daten wird über Foreign-Key Constraints sichergestellt.
 
 ### Segment
 
-- Beschreibt einen Teilabschnitt des Routennetzwerks, der von mehreren
-  Routen gemeinsam genutzt werden kann.
+- Beschreibt einen Teilabschnitt des Routennetzwerks, der von mehreren Routen gemeinsam genutzt werden kann.
 
 - Geometrien bilden Netzwerk.
 
@@ -59,8 +46,8 @@ alt="Ein Bild, das Text, Karte, Diagramm, Atlas enthält. KI-generierte Inhalte 
 
 ## Schema
 
-<img src="./media/image12.png" style="width:5.32292in;height:7.03808in"
-alt="Ein Bild, das Text, Screenshot, Diagramm, Schrift enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Struktur in Datenbankansicht](./media/image12.png)
+
 
 ### Segment
 

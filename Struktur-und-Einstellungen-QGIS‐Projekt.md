@@ -5,8 +5,6 @@
 - Der Route-Editor (.sqlite) bildet den internen «Master» der aktuellen
   Routengeometrien.
 
-<!-- -->
-
 - Im Route-Editor werden nur die notwendigen minimalen Informationen
   erfasst (Geometrie, minimale Attribute).
 
@@ -41,8 +39,7 @@
 
 3.  Suchradius für Stützpunktbearbeitung: 20 Pixel
 
-<img src="./media/image1.png" style="width:7.5123in;height:4.43114in"
-alt="Ein Bild, das Text, Screenshot, Software, Computersymbol enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Digitalisierungseinstellungen](./media/image1.png)
 
 ## Layer-Struktur
 
@@ -50,8 +47,7 @@ Editiert werden die Layer Segments, Sections, Routes. Tabellen (Gruppe
 Tables) können eingeklappt werden, da diese beim Editieren nicht
 relevant sind (Änderungen erfolgen automatisch im Hintergrund).
 
-<img src="./media/image2.png" style="width:2.5in;height:2.19792in"
-alt="Ein Bild, das Text, Screenshot, Schrift enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Layer-Struktur](./media/image2.png)
 
 ## Mehrere Darstellungen pro Layer definieren
 
@@ -61,8 +57,7 @@ definiert werden. Bei Bedarf kann einfach zwischen diesen gewechselt
 werden. Wichtig: Das kopieren der Layer kann die Funktionalität
 beeinträchtigen.
 
-<img src="./media/image3.png" style="width:6.5in;height:4.8125in"
-alt="Ein Bild, das Text, Screenshot, Karte enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Layer-Styles](./media/image3.png)
 
 ## Formularansicht auf eigene Bedürfnisse anpassen
 
@@ -97,14 +92,12 @@ Per Default auf **3** gesetzt. Das heisst: Die automatische Zuweisung
 von Segments zu Sections erfolgt erst dann, wenn 3 oder mehr Stützpunkte
 von Section und Segment identisch sind. Dadurch wird vermieden, dass
 Abzweigungen / alternative Routen zugeordnet werden.  
-<img src="./media/image4.png" style="width:2.59375in;height:1.39583in"
-alt="Ein Bild, das Text, Karte, Atlas enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Beispiel doppeltes Segment-Matching](./media/image4.png)
 
 Das führt jedoch dazu, dass Kleinstsegmente nicht zugewiesen werden,
 welche nur aus Start- und End-Stützpunkt bestehen
 
-<img src="./media/image5.png" style="width:7.5in;height:3.96645in"
-alt="Ein Bild, das Text, Screenshot, Software, Computersymbol enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Config Tabelle mit snap_vertices und Auswirkung in Section Formular](./media/image5.png)
 
 ## Datenbank sporadisch “entschlacken”
 
@@ -112,5 +105,4 @@ alt="Ein Bild, das Text, Screenshot, Software, Computersymbol enthält. KI-gener
 
 2.  Datenbank-Reiter → VACUUM ausführen
 
-<img src="./media/image6.png" style="width:4.89583in;height:3.10417in"
-alt="Ein Bild, das Text, Screenshot, Software, Webseite enthält. KI-generierte Inhalte können fehlerhaft sein." />
+![Datenbankmanager](./media/image6.png)
