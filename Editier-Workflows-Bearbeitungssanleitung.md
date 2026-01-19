@@ -1,7 +1,6 @@
 # Editier-Workflows / Bearbeitungssanleitung
 
-Alle Schritte erfolgen mit bestehender/bekannter
-QGIS-Standard-Editier-Funktionalität
+Alle Schritte erfolgen mit bestehender/bekannter QGIS-Standard-Editier-Funktionalität.
 
 ## Netzwerk (Segments) mit neuen Segmenten ergänzen
 
@@ -39,6 +38,17 @@ QGIS-Standard-Editier-Funktionalität
 
 3.  Position-Code und Routenzuweisung eingeben, speichern, fertig  
     → Achtung: Position Codes der bestehenden Segmente ändern / überprüfen im Layer “Routes”, falls neue Section nicht an letzter Position.
+
+## Video Beispiele
+
+### Basic Editing
+
+[![SAC Route Network Editor - Basic Editing](https://img.youtube.com/vi/DC-EC8uWL9Q/hqdefault.jpg)](https://youtu.be/DC-EC8uWL9Q)
+
+### Vereinfachte Erfassung (neu ab Herbst 2025)
+
+[![SAC Route Network Editor - Vereinfachte Erfassung](https://img.youtube.com/vi/rUBkw3Dhqxg/hqdefault.jpg)](https://youtu.be/rUBkw3Dhqxg)
+
 
 ## Bestehende Section in ihrer Ausdehnung auf Netz anpassen
 
