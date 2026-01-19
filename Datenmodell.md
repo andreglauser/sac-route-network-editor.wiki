@@ -1,6 +1,6 @@
-# Datenmodell (in GitHub übernehmen)
+# Datenmodell
 
-## Einzelkompnentent
+## Einzelkomponenten
 
 ![Struktur der Objekte](./media/image10.png)
 
