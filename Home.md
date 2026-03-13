@@ -18,3 +18,8 @@ Welcome to the sac-route-network-editor wiki!
 ### Vereinfachte Erfassung (neu ab Herbst 2025)
 
 [![SAC Route Network Editor - Vereinfachte Erfassung](https://img.youtube.com/vi/rUBkw3Dhqxg/hqdefault.jpg)](https://youtu.be/rUBkw3Dhqxg)
+
+### Zweistufige Bearbeitung - Routes & Segments (Neu ab Frühling 2026)
+
+[![SAC Route Network Editor - Zweistufige Bearbeitung](https://img.youtube.com/vi/l94mKNMn9xo/hqdefault.jpg)](https://youtu.be/l94mKNMn9xo)
+
